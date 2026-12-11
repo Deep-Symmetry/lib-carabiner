@@ -9,6 +9,17 @@ This change log follows the conventions of
 Nothing so far.
 
 
+## [1.3.0] - 2026-12-11
+
+### Fixed
+
+- Incorporates Carabiner 1.3.0: Eliminate crash caused by trying to start Link during static initialization ([Issue #24](https://github.com/Deep-Symmetry/carabiner/issues/24), thanks [@aimerie](https://github.com/aimerie)).
+
+### Changed
+
+- Carabiner 1.3.0 updated Ableton Link to release 4.1.1
+
+
 ## [1.2.0] - 2024-07-08
 
 ### Changed:
@@ -46,7 +57,8 @@ Initial release (version number chosen to match embedded Carabiner
 version).
 
 
-[unreleased]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.2.0...HEAD
+[unreleased]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.1.6...v1.2.0
 [1.1.6]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.1.5...v1.1.6
 [1.1.5]: https://github.com/Deep-Symmetry/lib-carabiner/compare/v1.1.4...v1.1.5
